@@ -1,4 +1,4 @@
-# PSI MI XML (miXML)
+# PSI-MI XML (miXML)
 Molecular Interaction XML format
 
 # PSI-MI XML 2.5 #
