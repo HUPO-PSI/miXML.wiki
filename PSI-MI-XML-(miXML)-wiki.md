@@ -1,6 +1,3 @@
-# PSI-MI XML (miXML)
-Molecular Interaction XML Format
-
 # PSI-MI XML 2.5 #
 
 The PSI-MI XML 2.5 is a community standard for molecular interactions which has been jointly developed by major data providers (BIND, CellZome, DIP, GSK, HPRD, Hybrigenics, IntAct, MINT, MIPS, Serono, U. Bielefeld, U. Bordeaux, U. Cambridge, and others).
