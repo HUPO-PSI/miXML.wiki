@@ -12,7 +12,7 @@ It can be used for storing any kind of molecular interaction data :
   * not only protein-protein interactions, can describe nucleic acids interactions and others
   * hierarchical complexes modelling by using interactionRef in participants instead of an interactor
 
-Data representation in PSI-MI 2.5 XML relies heavily on the use of controlled vocabularies. They can be accessed easily via the Ontology Lookup Service: [PSI-MI](http://www.ebi.ac.uk/ols/mi), [PSI-MOD](http://www.ebi.ac.uk/ols/mod).
+Data representation in PSI-MI 2.5 XML relies heavily on the use of controlled vocabularies. They can be accessed easily via the Ontology Lookup Service: [PSI-MI](http://www.ebi.ac.uk/ols/ontologies/mi), [PSI-MOD](http://www.ebi.ac.uk/ols/ontologies/mod).
 
 ### Simplified view of the schema ###
 
